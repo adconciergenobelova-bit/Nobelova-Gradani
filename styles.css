@@ -326,6 +326,24 @@ article[id] {
   white-space: nowrap;
 }
 
+.service-training-logos {
+  flex-wrap: nowrap;
+  gap: 0.4375rem;
+}
+.service-training-logos img {
+  height: 1.5rem;
+}
+@media (min-width: 640px) {
+  .service-training-logos {
+    flex-wrap: wrap;
+    column-gap: 1rem;
+    row-gap: 0.5rem;
+  }
+  .service-training-logos img {
+    height: 2.5rem;
+  }
+}
+
 /* FAQ */
 .faq {
   border: 1px solid rgba(36, 17, 63, 0.1);
