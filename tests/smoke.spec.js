@@ -22,6 +22,7 @@ test.describe("landing page", () => {
     await expect(serviceCards).toHaveCount(4);
     await expect(serviceCards.nth(2)).toContainText("School Health Screening");
     await expect(serviceCards.nth(3)).toContainText("Training & Certification");
+    await expect(serviceCards.nth(3).locator(".service-training-logos img")).toHaveCount(6);
 
     const tabs = page.locator(".inq-tab");
     await expect(tabs).toHaveCount(4);
