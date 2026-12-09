@@ -1,0 +1,7 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/nobelova/public_html/public
+    - /bin/mkdir -p $DEPLOYPATH
+    - /usr/bin/rsync -av --exclude='.git/' --exclude='.cpanel.yml' ./ $DEPLOYPATH/
